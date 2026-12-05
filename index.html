@@ -13,7 +13,7 @@
 <meta property="og:url" content="https://nomikai-seisan.pages.dev/">
 <meta name="google-site-verification" content="ldJe9f6PhRv8bnPN9nav450M-7zvJVOCgRpXdodH51c" />
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9232596735095816" crossorigin="anonymous"></script>
-</head>
+<style>#quality-extra label{display:block;margin:.7rem 0}#quality-extra input{max-width:100%;font-size:16px;box-sizing:border-box}#quality-extra fieldset{min-width:0}</style></head>
 <body>
 <header>飲み会精算</header>
 <main>
@@ -35,8 +35,8 @@
 <h2>使い方と計算・入力のルール</h2>
 <p>各会計はその会計の参加者だけで均等に負担します。割り切れない1円は、参加者リストの上から順に加算します。立替者はその会計の参加者に含まれなくても設定できます。</p>
 </section>
-</main>
-<footer>入力内容はブラウザ内で処理し、このページから外部に送信しません。 <a href="/privacy">プライバシー</a></footer>
+<section id="quality-extra" style="margin:2rem 0;padding:1rem;border:1px solid currentColor;border-radius:12px"><h2>端数の割り勘確認</h2><p>一次会9,000円をAが立て替え、A・B・Cが参加。B・Cだけの二次会4,000円をBが立て替えた場合、BからAに1,000円、CからAに5,000円で精算できます。</p><label>会計額（円）<input id="q-a" type="number" min="0" step="1" value="10000"></label><label>人数<input id="q-b" type="number" min="1" step="1" value="3"></label><p id="q-out" aria-live="polite"></p><script>(()=>{const a=document.getElementById('q-a'),b=document.getElementById('q-b'),o=document.getElementById('q-out');function run(){let x=Number(a.value),y=Number(b.value);if(!Number.isSafeInteger(x)||!Number.isSafeInteger(y)||x<0||y<1){o.textContent='正しい整数を入力してください';return}let q=Math.floor(x/y),r=x%y;o.textContent=r?r+' 人が '+(q+1)+' 円、残り '+(y-r)+' 人が '+q+' 円':'全員 '+q+' 円'}a.oninput=b.oninput=run;run()})();</script></section></main>
+<footer>入力内容はブラウザ内で処理し、このページから外部に送信しません。 <a href="/privacy">プライバシー</a><div><a href="/about.html">運営方針</a></div></footer>
 <script>
 'use strict';
 const form = document.querySelector('#tool');
